@@ -11,7 +11,7 @@ Begin DesktopWindow winAbout
    HasMaximizeButton=   False
    HasMinimizeButton=   False
    HasTitleBar     =   True
-   Height          =   135
+   Height          =   175
    ImplicitInstance=   True
    MacProcID       =   0
    MaximumHeight   =   32000
@@ -21,47 +21,48 @@ Begin DesktopWindow winAbout
    MinimumHeight   =   64
    MinimumWidth    =   64
    Resizeable      =   False
-   Title           =   "About"
+   Title           =   "About WiiMastKey"
    Type            =   0
    Visible         =   False
-   Width           =   230
-   Begin DesktopListBox lb_About
+   Width           =   280
+   Begin DesktopTable tbl_About
       AllowAutoDeactivate=   True
       AllowAutoHideScrollbars=   True
+      AllowColumnReordering=   False
       AllowExpandableRows=   False
-      AllowFocusRing  =   True
+      AllowFocusRing  =   False
       AllowResizableColumns=   False
+      AllowResizableRows=   False
       AllowRowDragging=   False
       AllowRowReordering=   False
-      Bold            =   True
-      ColumnCount     =   1
-      ColumnWidths    =   ""
+      Bold            =   False
+      ColumnCount     =   2
+      ColumnWidths    =   "40%,*"
       DefaultRowHeight=   -1
       DropIndicatorVisible=   False
       Enabled         =   True
       FontName        =   "System"
-      FontSize        =   11.0
+      FontSize        =   0.0
       FontUnit        =   0
       GridLineStyle   =   0
       HasBorder       =   False
-      HasHeader       =   False
+      HasColumnHeader =   False
       HasHorizontalScrollbar=   False
       HasVerticalScrollbar=   True
-      HeadingIndex    =   -1
-      Height          =   135
+      Height          =   175
       Index           =   -2147483648
       InitialValue    =   ""
       Italic          =   False
       Left            =   0
-      LockBottom      =   False
+      LockBottom      =   True
       LockedInPosition=   True
       LockLeft        =   True
-      LockRight       =   False
+      LockRight       =   True
       LockTop         =   True
       RequiresSelection=   False
       RowSelectionType=   0
       Scope           =   0
-      TabIndex        =   18
+      TabIndex        =   0
       TabPanelIndex   =   0
       TabStop         =   True
       Tooltip         =   ""
@@ -69,9 +70,7 @@ Begin DesktopWindow winAbout
       Transparent     =   False
       Underline       =   False
       Visible         =   True
-      Width           =   230
-      _ScrollOffset   =   0
-      _ScrollWidth    =   -1
+      Width           =   280
    End
 End
 #tag EndDesktopWindow
@@ -79,32 +78,21 @@ End
 #tag WindowCode
 	#tag Event
 		Sub Opening()
-		  If TargetLinux Then
-		    
-		    winAbout.Height = 200
-		    winAbout.Width = 250
-		    
-		    lb_About.Height = 200
-		    lb_About.Width = 250
-		    
-		  ElseIf TargetMacOS Then
-		    
-		    winAbout.Width = 280
-		    lb_About.Width = 280
-		    
-		  End If
-		  
-		  Var d As DateTime = DateTime.Now
-		  
-		  lb_About.AddRow("")
-		  lb_About.AddRow("----------------- " + app.Description + " " + app.Version) + " -----------------"
-		  lb_About.AddRow("◾Build Date " + app.BuildDate.ShortDate)
-		  lb_About.AddRow("◾Copyright " + d.Year.ToString + " " + app.Copyright)
-		  lb_About.AddRow("◾Xojo Version " + Str(XojoVersionString))
-		  lb_About.AddRow("")
-		  lb_About.AddRow(" ----- Credits -----")
-		  lb_About.AddRow("◾Original tool by Hector Martin (marcan)")
-		  lb_About.AddRow("◾Icons by Freepik")
+		  #If TargetLinux Then
+		    // Linux themes use larger fonts and row heights, so give the table more room
+		    Self.Height = 200
+		    tbl_About.Height = Self.Height
+		  #EndIf
+
+		  Var built As DateTime = App.BuildDateTime
+
+		  tbl_About.AddRow("App", App.Description)
+		  tbl_About.AddRow("Version", App.Version)
+		  tbl_About.AddRow("Build date", built.ToString(Locale.Current, DateTime.FormatStyles.Medium, DateTime.FormatStyles.None))
+		  tbl_About.AddRow("Copyright", "© " + built.Year.ToString + " " + App.Copyright)
+		  tbl_About.AddRow("Xojo version", XojoVersionString)
+		  tbl_About.AddRow("Original tool", "Hector Martin (marcan)")
+		  tbl_About.AddRow("Icons", "Freepik")
 		End Sub
 	#tag EndEvent
 

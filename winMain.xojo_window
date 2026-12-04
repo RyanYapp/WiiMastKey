@@ -16,7 +16,7 @@ Begin DesktopWindow winMain
    MacProcID       =   0
    MaximumHeight   =   32000
    MaximumWidth    =   32000
-   MenuBar         =   25294847
+   MenuBar         =   0
    MenuBarVisible  =   False
    MinimumHeight   =   64
    MinimumWidth    =   64
@@ -47,7 +47,7 @@ Begin DesktopWindow winMain
       LockTop         =   True
       MacButtonStyle  =   4
       Scope           =   0
-      TabIndex        =   0
+      TabIndex        =   1
       TabPanelIndex   =   0
       TabStop         =   True
       Tooltip         =   ""
@@ -84,13 +84,13 @@ Begin DesktopWindow winMain
       Password        =   False
       ReadOnly        =   False
       Scope           =   0
-      TabIndex        =   2
+      TabIndex        =   0
       TabPanelIndex   =   0
       TabStop         =   True
       Text            =   ""
       TextAlignment   =   0
       TextColor       =   &c000000
-      Tooltip         =   ""
+      Tooltip         =   "The 8-digit confirmation number shown on the Wii's parental controls reset screen"
       Top             =   20
       Transparent     =   False
       Underline       =   False
@@ -107,6 +107,7 @@ Begin DesktopWindow winMain
       FontUnit        =   0
       Height          =   20
       Index           =   -2147483648
+      InitialParent   =   ""
       Italic          =   False
       Left            =   20
       LockBottom      =   False
@@ -129,38 +130,38 @@ Begin DesktopWindow winMain
       Underline       =   False
       Visible         =   True
       Width           =   250
-      Begin DesktopButton btn_Copy
-         AllowAutoDeactivate=   True
-         Bold            =   False
-         Cancel          =   False
-         Caption         =   "Copy"
-         Default         =   True
-         Enabled         =   False
-         FontName        =   "System"
-         FontSize        =   11.0
-         FontUnit        =   0
-         Height          =   20
-         Index           =   -2147483648
-         InitialParent   =   "lbl_Result"
-         Italic          =   False
-         Left            =   230
-         LockBottom      =   False
-         LockedInPosition=   True
-         LockLeft        =   True
-         LockRight       =   False
-         LockTop         =   True
-         MacButtonStyle  =   0
-         Scope           =   0
-         TabIndex        =   0
-         TabPanelIndex   =   0
-         TabStop         =   True
-         Tooltip         =   ""
-         Top             =   95
-         Transparent     =   True
-         Underline       =   False
-         Visible         =   True
-         Width           =   40
-      End
+   End
+   Begin DesktopButton btn_Copy
+      AllowAutoDeactivate=   True
+      Bold            =   False
+      Cancel          =   False
+      Caption         =   "Copy"
+      Default         =   False
+      Enabled         =   False
+      FontName        =   "System"
+      FontSize        =   11.0
+      FontUnit        =   0
+      Height          =   20
+      Index           =   -2147483648
+      InitialParent   =   ""
+      Italic          =   False
+      Left            =   230
+      LockBottom      =   False
+      LockedInPosition=   True
+      LockLeft        =   True
+      LockRight       =   False
+      LockTop         =   True
+      MacButtonStyle  =   0
+      Scope           =   0
+      TabIndex        =   2
+      TabPanelIndex   =   0
+      TabStop         =   True
+      Tooltip         =   "Copy the master key to the clipboard"
+      Top             =   95
+      Transparent     =   True
+      Underline       =   False
+      Visible         =   True
+      Width           =   40
    End
    Begin DesktopLabel lbl_Details
       AllowAutoDeactivate=   True
@@ -171,6 +172,7 @@ Begin DesktopWindow winMain
       FontUnit        =   0
       Height          =   20
       Index           =   -2147483648
+      InitialParent   =   ""
       Italic          =   True
       Left            =   20
       LockBottom      =   False
@@ -193,37 +195,37 @@ Begin DesktopWindow winMain
       Underline       =   False
       Visible         =   True
       Width           =   250
-      Begin DesktopDisclosureTriangle dt_Detail
-         Active          =   False
-         AllowAutoDeactivate=   True
-         AllowFocus      =   False
-         AllowTabStop    =   True
-         Enabled         =   True
-         FacingDirection =   1
-         Height          =   20
-         Index           =   -2147483648
-         InitialParent   =   "lbl_Details"
-         Left            =   179
-         LockBottom      =   False
-         LockedInPosition=   True
-         LockLeft        =   True
-         LockRight       =   False
-         LockTop         =   True
-         PanelIndex      =   0
-         Scope           =   0
-         TabIndex        =   0
-         TabPanelIndex   =   0
-         Tooltip         =   ""
-         Top             =   130
-         Transparent     =   True
-         Value           =   False
-         Visible         =   False
-         Width           =   18
-         _mIndex         =   0
-         _mInitialParent =   ""
-         _mName          =   ""
-         _mPanelIndex    =   0
-      End
+   End
+   Begin DesktopDisclosureTriangle dt_Detail
+      Active          =   False
+      AllowAutoDeactivate=   True
+      AllowFocus      =   False
+      AllowTabStop    =   True
+      Enabled         =   True
+      FacingDirection =   1
+      Height          =   20
+      Index           =   -2147483648
+      InitialParent   =   ""
+      Left            =   179
+      LockBottom      =   False
+      LockedInPosition=   True
+      LockLeft        =   True
+      LockRight       =   False
+      LockTop         =   True
+      PanelIndex      =   0
+      Scope           =   0
+      TabIndex        =   5
+      TabPanelIndex   =   0
+      Tooltip         =   ""
+      Top             =   130
+      Transparent     =   True
+      Value           =   False
+      Visible         =   False
+      Width           =   18
+      _mIndex         =   0
+      _mInitialParent =   ""
+      _mName          =   ""
+      _mPanelIndex    =   0
    End
    Begin DesktopLabel lbl_ConfNum
       AllowAutoDeactivate=   True
@@ -244,7 +246,7 @@ Begin DesktopWindow winMain
       Multiline       =   False
       Scope           =   0
       Selectable      =   False
-      TabIndex        =   5
+      TabIndex        =   6
       TabPanelIndex   =   0
       TabStop         =   True
       Text            =   "Confirmation Number:"
@@ -260,7 +262,7 @@ Begin DesktopWindow winMain
    Begin DesktopTextArea ta_Details
       AllowAutoDeactivate=   True
       AllowFocusRing  =   False
-      AllowSpellChecking=   True
+      AllowSpellChecking=   False
       AllowStyledText =   False
       AllowTabs       =   False
       BackgroundColor =   &cFFFFFF
@@ -289,7 +291,7 @@ Begin DesktopWindow winMain
       Multiline       =   True
       ReadOnly        =   True
       Scope           =   0
-      TabIndex        =   9
+      TabIndex        =   7
       TabPanelIndex   =   0
       TabStop         =   True
       Text            =   ""
@@ -306,25 +308,25 @@ Begin DesktopWindow winMain
    End
    Begin DesktopCanvas Canv_Info
       AllowAutoDeactivate=   True
-      AllowFocus      =   False
+      AllowFocus      =   True
       AllowFocusRing  =   True
       AllowTabs       =   False
       Backdrop        =   0
       Enabled         =   True
       Height          =   20
       Index           =   -2147483648
-      Left            =   268
+      Left            =   264
       LockBottom      =   False
       LockedInPosition=   True
       LockLeft        =   True
       LockRight       =   False
       LockTop         =   True
       Scope           =   0
-      TabIndex        =   10
+      TabIndex        =   8
       TabPanelIndex   =   0
       TabStop         =   True
-      Tooltip         =   ""
-      Top             =   133
+      Tooltip         =   "About WiiMastKey"
+      Top             =   131
       Transparent     =   True
       Visible         =   True
       Width           =   20
@@ -335,22 +337,87 @@ End
 #tag WindowCode
 	#tag Event
 		Sub Opening()
-		  Var now As New Date
-		  dateValue = Format(now.Month, "00") + Format(now.Day, "00")
-		  dateUsed = Format(now.Day, "00") + "/" + Format(now.Month, "00")
-		  
-		  If TargetMacOS Then btn_Copy.Width = 45
+		  #If TargetWindows Then
+		    // With "Use WinUI" turned on, Windows draws text larger than the old Win32
+		    // controls did, which clipped "Confirmation Number:". Widen the window and
+		    // move or stretch the controls to match. Adjust kWindowsExtraWidth if needed.
+		    Self.Width = Self.Width + kWindowsExtraWidth
+		    lbl_ConfNum.Width = lbl_ConfNum.Width + kWindowsExtraWidth
+		    tf_ConfNum.Left = tf_ConfNum.Left + kWindowsExtraWidth
+		    btn_Calc.Width = btn_Calc.Width + kWindowsExtraWidth
+		    lbl_Result.Width = lbl_Result.Width + kWindowsExtraWidth
+		    btn_Copy.Left = btn_Copy.Left + kWindowsExtraWidth
+		    lbl_Details.Width = lbl_Details.Width + kWindowsExtraWidth
+		    // The triangle sits beside the centred "Show details" text, so it moves half as far
+		    dt_Detail.Left = dt_Detail.Left + (kWindowsExtraWidth \ 2)
+		    ta_Details.Width = ta_Details.Width + kWindowsExtraWidth
+		    Canv_Info.Left = Canv_Info.Left + kWindowsExtraWidth
+		  #ElseIf TargetMacOS Then
+		    // macOS push buttons need a little more room for the "Copy" caption
+		    btn_Copy.Width = 45
+		  #EndIf
+
+		  Self.Height = kCollapsedHeight
 		End Sub
 	#tag EndEvent
 
 
-	#tag Property, Flags = &h0
-		dateUsed As String
+	#tag Method, Flags = &h21
+		Private Sub ResetResult()
+		  // Clears the previous result. Collapse the triangle first, because changing its
+		  // Value fires ValueChanged, which updates the details label and window height.
+		  dt_Detail.Value = False
+		  dt_Detail.Visible = False
+		  SetDetailsExpanded(False)
+
+		  mMasterKey = ""
+		  lbl_Result.Text = ""
+		  lbl_Details.Text = ""
+		  ta_Details.Text = ""
+		  btn_Copy.Enabled = False
+		End Sub
+	#tag EndMethod
+
+	#tag Method, Flags = &h21
+		Private Sub SetDetailsExpanded(expanded As Boolean)
+		  If expanded Then
+		    Self.Height = kExpandedHeight
+		    lbl_Details.Text = "Hide details"
+		  Else
+		    Self.Height = kCollapsedHeight
+		    lbl_Details.Text = "Show details"
+		  End If
+		End Sub
+	#tag EndMethod
+
+	#tag Method, Flags = &h21
+		Private Sub ShowAbout()
+		  winAbout.ShowModal(Self)
+		End Sub
+	#tag EndMethod
+
+
+	#tag Property, Flags = &h21
+		Private mInfoHover As Boolean
 	#tag EndProperty
 
-	#tag Property, Flags = &h0
-		dateValue As String
+	#tag Property, Flags = &h21
+		Private mInfoPressed As Boolean
 	#tag EndProperty
+
+	#tag Property, Flags = &h21
+		Private mMasterKey As String
+	#tag EndProperty
+
+
+	#tag Constant, Name = kCollapsedHeight, Type = Double, Dynamic = False, Default = \"155", Scope = Private
+	#tag EndConstant
+
+	#tag Constant, Name = kExpandedHeight, Type = Double, Dynamic = False, Default = \"345", Scope = Private
+	#tag EndConstant
+
+	#tag Constant, Name = kWindowsExtraWidth, Type = Double, Dynamic = False, Default = \"40", Scope = Private
+	#tag EndConstant
 
 
 #tag EndWindowCode
@@ -358,25 +425,35 @@ End
 #tag Events btn_Calc
 	#tag Event
 		Sub Pressed()
-		  lbl_Result.Text = ""
-		  Var result As String = WiiHelper.GetWiiResetCode(tf_ConfNum.Text.Trim, dateValue)
-		  lbl_Result.Text = "Your master key: " + result
-		  lbl_Details.Text = "Show details"
-		  Me.Enabled = False
+		  Var confNum As String = tf_ConfNum.Text.Trim
+		  If confNum.Length <> 8 Then Return
+
+		  // Read the date when the button is pressed, so the key stays correct
+		  // even if the app was left open past midnight.
+		  Var now As DateTime = DateTime.Now
+		  Var dateValue As String = Format(now.Month, "00") + Format(now.Day, "00")
+		  Var dateUsed As String = Format(now.Day, "00") + "/" + Format(now.Month, "00")
+
+		  mMasterKey = WiiHelper.GetWiiResetCode(confNum, dateValue)
+
+		  lbl_Result.Text = "Your master key: " + mMasterKey
+		  dt_Detail.Value = False
 		  dt_Detail.Visible = True
+		  SetDetailsExpanded(False)
 		  btn_Copy.Enabled = True
-		  
-		  Var ConfNumUsed As String = tf_ConfNum.Text.Trim.Middle(4, 4)
-		  
+		  Me.Enabled = False
+
+		  Var digitsUsed As String = confNum.Middle(4, 4)
+
 		  ta_Details.Text = _
 		  "Date used: " + dateUsed + " (" + dateValue + ")" + EndOfLine + _
-		  "Confirmation number digits used: " + ConfNumUsed +  EndOfLine + _
-		  "Concatenated string: " + dateValue + " & " + ConfNumUsed + " = " + WiiHelper.fullString + EndOfLine + EndOfLine + _
+		  "Confirmation number digits used: " + digitsUsed + EndOfLine + _
+		  "Concatenated string: " + dateValue + " & " + digitsUsed + " = " + WiiHelper.fullString + EndOfLine + EndOfLine + _
 		  "Step 1 - CRC32 output: " + WiiHelper.afterCRC.ToString + EndOfLine + _
 		  "Step 2 - XOR 43690: " + WiiHelper.afterXOR.ToString + EndOfLine + _
 		  "Step 3 - Add 5313: " + WiiHelper.afterAdd.ToString + EndOfLine + _
-		  "Step 4 - Modulo 100000 : " + WiiHelper.afterModulo.ToString + EndOfLine + EndOfLine + _
-		  "Master key: " + result + EndOfLine + EndOfLine + _
+		  "Step 4 - Modulo 100000: " + WiiHelper.afterModulo.ToString + EndOfLine + EndOfLine + _
+		  "Master key: " + mMasterKey + EndOfLine + EndOfLine + _
 		  "⚠️ The Wii's date must match the date shown above."
 		End Sub
 	#tag EndEvent
@@ -384,42 +461,49 @@ End
 #tag Events tf_ConfNum
 	#tag Event
 		Sub TextChanged()
-		  lbl_Result.Text = ""
-		  lbl_Details.Text = ""
-		  ta_Details.Text = ""
-		  dt_Detail.Visible = False
-		  winMain.Height = 155
-		  btn_Copy.Enabled = False
-		  btn_Calc.Enabled = (Me.Text.Length = 8)
+		  // Keep digits only. KeyDown blocks typed letters, but pasted text arrives here.
+		  Var digits As String
+		  For Each ch As String In Me.Text.Characters
+		    If ch >= "0" And ch <= "9" Then digits = digits + ch
+		  Next
+		  If digits.Length > 8 Then digits = digits.Left(8)
+
+		  If digits <> Me.Text Then
+		    // Assigning Text fires TextChanged again, which then does the reset below
+		    Me.Text = digits
+		    Me.SelectionStart = digits.Length
+		    Return
+		  End If
+
+		  ResetResult
+		  btn_Calc.Enabled = (digits.Length = 8)
 		End Sub
 	#tag EndEvent
 	#tag Event
 		Function KeyDown(key As String) As Boolean
-		  If key = Chr(13) And Me.Text.Length = 8 Then
-		    
-		    If lbl_Result.Text = "" Then
-		      btn_Calc.Press
-		    End If
-		    
-		    Return True
-		    
-		  End If
-		  
-		  If IsNumeric(key) Then
-		    Return False
-		  ElseIf Asc(key) < 32 Or Asc(key) = 127 Or Asc(key) = 8 Then
-		    Return False
-		  Else
+		  // Return or Enter generates the key, if it hasn't already been generated
+		  If key = Chr(13) Or key = Chr(3) Then
+		    If btn_Calc.Enabled Then btn_Calc.Press
 		    Return True
 		  End If
+
+		  // Let control keys through (Backspace, Delete, arrows, Ctrl+V and so on)
+		  Var code As Integer = key.Asc
+		  If code < 32 Or code = 127 Then Return False
+
+		  // Block anything typed that isn't a digit
+		  Return Not (key >= "0" And key <= "9")
 		End Function
 	#tag EndEvent
 #tag EndEvents
 #tag Events btn_Copy
 	#tag Event
 		Sub Pressed()
+		  If mMasterKey.IsEmpty Then Return
+
 		  Var c As New Clipboard
-		  c.Text = lbl_Result.Text.Right(5)
+		  c.Text = mMasterKey
+		  c.Close
 		End Sub
 	#tag EndEvent
 #tag EndEvents
@@ -436,13 +520,7 @@ End
 	#tag EndEvent
 	#tag Event
 		Sub ValueChanged()
-		  If IsContextualClick = False Then
-		    If winMain.Height = 155 Then
-		      winMain.Height = 345
-		    Else
-		      winMain.Height = 155
-		    End If
-		  End If
+		  SetDetailsExpanded(Me.Value)
 		End Sub
 	#tag EndEvent
 #tag EndEvents
@@ -450,30 +528,95 @@ End
 	#tag Event
 		Sub MouseEnter()
 		  Me.MouseCursor = System.Cursors.FingerPointer
+		  mInfoHover = True
+		  Me.Refresh
 		End Sub
 	#tag EndEvent
 	#tag Event
 		Sub MouseExit()
 		  Me.MouseCursor = Nil
+		  mInfoHover = False
+		  mInfoPressed = False
+		  Me.Refresh
 		End Sub
 	#tag EndEvent
 	#tag Event
 		Sub Paint(g As Graphics, areas() As Rect)
-		  g.DrawingColor = Color.RGB(0, 120, 215)
-		  g.FillRoundRectangle(0, 0, me.Width, me.Height, 4, 4)
-		  g.DrawingColor = Color.White
-		  g.Bold = True
-		  
-		  Var textX As Integer = (me.Width - g.TextWidth("i")) / 2
-		  Var textY As Integer = ((me.Height - g.TextHeight) / 2) + g.FontAscent
-		  
-		  g.DrawText("i", textX, textY)
+		  #Pragma Unused areas
+
+		  // A flat, Fluent-style "info" badge: an outlined circle normally, filled with the
+		  // system highlight colour on hover. Uses theme colours so it suits dark mode.
+		  g.AntiAliased = True
+
+		  Var size As Double = Min(Me.Width, Me.Height) - 2
+		  Var x As Double = (Me.Width - size) / 2
+		  Var y As Double = (Me.Height - size) / 2
+		  Var cx As Double = Me.Width / 2
+
+		  Var glyph As Color
+		  If mInfoHover Then
+		    Var accent As Color = Color.HighlightColor
+		    If mInfoPressed Then
+		      // Slightly see-through while the mouse button is held down
+		      accent = Color.RGB(accent.Red, accent.Green, accent.Blue, 60)
+		    End If
+		    g.DrawingColor = accent
+		    g.FillOval(x, y, size, size)
+		    glyph = Color.White
+		  Else
+		    glyph = Color.TextColor
+		    g.DrawingColor = glyph
+		    g.PenSize = 1.5
+		    g.DrawOval(x + 0.75, y + 0.75, size - 1.5, size - 1.5)
+		  End If
+
+		  // The "i": a round dot above a rounded stem
+		  g.DrawingColor = glyph
+		  Var dot As Double = size * 0.16
+		  g.FillOval(cx - dot / 2, y + size * 0.22, dot, dot)
+		  Var stemW As Double = size * 0.13
+		  Var stemTop As Double = y + size * 0.44
+		  Var stemH As Double = size * 0.34
+		  g.FillRoundRectangle(cx - stemW / 2, stemTop, stemW, stemH, stemW, stemW)
 		End Sub
 	#tag EndEvent
 	#tag Event
 		Function MouseDown(x As Integer, y As Integer) As Boolean
-		  winAbout.ShowModal(winMain)
+		  #Pragma Unused x
+		  #Pragma Unused y
+		  mInfoPressed = True
+		  Me.Refresh
+		  Return True // so MouseUp fires
 		End Function
+	#tag EndEvent
+	#tag Event
+		Sub MouseUp(x As Integer, y As Integer)
+		  mInfoPressed = False
+		  Me.Refresh
+		  // Only open About if the mouse was released over the icon
+		  If x >= 0 And y >= 0 And x < Me.Width And y < Me.Height Then ShowAbout
+		End Sub
+	#tag EndEvent
+	#tag Event
+		Function KeyDown(key As String) As Boolean
+		  // Space, Return or Enter opens About when the icon has keyboard focus
+		  If key = " " Or key = Chr(13) Or key = Chr(3) Then
+		    ShowAbout
+		    Return True
+		  End If
+		End Function
+	#tag EndEvent
+	#tag Event
+		Sub FocusReceived()
+		  mInfoHover = True
+		  Me.Refresh
+		End Sub
+	#tag EndEvent
+	#tag Event
+		Sub FocusLost()
+		  mInfoHover = False
+		  Me.Refresh
+		End Sub
 	#tag EndEvent
 #tag EndEvents
 #tag ViewBehavior
@@ -719,21 +862,5 @@ End
 		InitialValue="False"
 		Type="Boolean"
 		EditorType=""
-	#tag EndViewProperty
-	#tag ViewProperty
-		Name="dateValue"
-		Visible=false
-		Group="Behavior"
-		InitialValue=""
-		Type="String"
-		EditorType="MultiLineEditor"
-	#tag EndViewProperty
-	#tag ViewProperty
-		Name="dateUsed"
-		Visible=false
-		Group="Behavior"
-		InitialValue=""
-		Type="String"
-		EditorType="MultiLineEditor"
 	#tag EndViewProperty
 #tag EndViewBehavior

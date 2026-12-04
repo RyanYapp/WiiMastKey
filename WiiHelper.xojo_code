@@ -13,8 +13,8 @@ Protected Module WiiHelper
 		End Function
 	#tag EndMethod
 
-	#tag Method, Flags = &h0
-		Function CRCByte(i As UInt64) As UInt64
+	#tag Method, Flags = &h21
+		Private Function CRCByte(i As UInt64) As UInt64
 		  Var crc As UInt64 = i
 		  For j As Integer = 0 To 7
 		    If Bitwise.BitAnd(crc, 1) <> 0 Then
@@ -29,6 +29,9 @@ Protected Module WiiHelper
 
 	#tag Method, Flags = &h0
 		Function GetWiiResetCode(confNum As String, datePrefix As String) As String
+		  // Each step is also stored in the module properties below so winMain can
+		  // show the working in its details panel.
+		  // UInt64 is deliberate: (CRC Xor &hAAAA) + &h14C1 can go past 32 bits.
 		  Var fullCode As String = datePrefix + confNum.Middle(4, 4)
 		  fullString = fullCode
 		  
