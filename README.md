@@ -9,7 +9,7 @@ Wii parental control reset tool
 
 3. Enter the confirmation number into WiiMastKey & generate the master key
 
-<img width="146" height="189" alt="1.2 Windows" src="https://github.com/user-attachments/assets/3e3e9f73-61ca-4c50-bf73-64ebee4783f7" />
+<img width="332" height="377" alt="1 3 Windows" src="https://github.com/user-attachments/assets/ffab627a-9d7c-45fa-bac4-c83acbb34d28" />
 
 4. On the Wii, enter the master key to disable parental controls
 
